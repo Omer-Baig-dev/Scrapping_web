@@ -1,5 +1,3 @@
-# Scrapping_web
-
 # Medium Article Scraper
 
 A robust, production-ready Python scraper for Medium articles. Designed to handle 58,000+ URLs efficiently with comprehensive error handling, progress tracking, and automatic checkpointing.
